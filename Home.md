@@ -2,7 +2,7 @@ Welcome to the habdec wiki!
 
 Binary Releases:
 
-[a link](https://github.com/ogre/habdec/wiki/files/bin_releases/habdec_linux_x64.zip)
+[habdec_linux_x64](./files/bin_releases/habdec_linux_x64.zip)
 
 link:files/bin_releases/habdec_OdroidXU4.zip[habdec_OdroidXU4.zip]
 
