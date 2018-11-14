@@ -9,3 +9,5 @@ Binary Releases:
 [habdec_RaspberryPi](./files/bin_releases/2018_11_09/habdec_RaspberryPi.zip)
 
 [habdec_windows](./files/bin_releases/2018_11_09/habdec_windows.zip)
+
+[RaspberryPi 3 image](https://my.pcloud.com/publink/show?code=XZLg8T7ZXPEIhfiaTbJUOI0j2yy2lhBVxCw7) size: 585 MB
