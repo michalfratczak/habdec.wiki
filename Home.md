@@ -4,13 +4,13 @@ Binary Releases:
 
 2019_01_05 - version 4ac7295632faa6283d247832fe1979816742af48
 
-[habdec_linux_x64](./files/bin_releases/2019_01_05/habdec_linux_x64.zip)
+[habdec_linux_x64](./files/bin_releases/2019_01_11/habdec_linux_x64.zip)
 
-[habdec_OdroidXU4](./files/bin_releases/2019_01_05/habdec_OdroidXU4.zip)
+[habdec_OdroidXU4](./files/bin_releases/2019_01_11/habdec_OdroidXU4.zip)
 
-[habdec_RaspberryPi](./files/bin_releases/2019_01_05/habdec_RaspberryPi.zip)
+[habdec_RaspberryPi](./files/bin_releases/2019_01_11/habdec_RaspberryPi.zip)
 
-[habdec_windows](./files/bin_releases/2019_01_05/habdec_windows.zip)
+[habdec_windows](./files/bin_releases/2019_01_11/habdec_windows.zip)
 
 
 
