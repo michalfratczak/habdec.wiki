@@ -2,7 +2,7 @@ Welcome to the habdec wiki!
 
 Binary Releases:
 
-2019_09_11 - version  3b475acae26b309d6c4c10361ca81f74719bf93f
+2019_09_11 - version  e524932a950f51953e6e012a0b2b01f57b18a12a
 
 [habdec_Linux_x64](./files/bin_releases/2019_09_11/habdec_linux_x64.zip)
 
