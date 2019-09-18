@@ -9,6 +9,8 @@ Binary Releases:
 
 [habdec_Windows](./files/bin_releases/2019_09_18/habdec_windows.zip)
 
+[habdec_RaspberryPI](./files/bin_releases/2019_09_18/habdec_RaspberryPi.zip)
+
 
 Older releases:
 
