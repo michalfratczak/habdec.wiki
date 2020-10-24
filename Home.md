@@ -1,5 +1,6 @@
 Welcome to the habdec wiki!
 
+These bin releases are quite old now. It is recommended to build latest version. The easiest way is to install raspberryPi image, pull latest repo and build.
 
 Binary Releases:
 
