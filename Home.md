@@ -29,4 +29,4 @@ Older releases:
 
 rPI image is NOT up-to-date. After installation, pull and rebuild.
 
-[RaspberryPi 3 image](https://my.pcloud.com/publink/show?code=XZLg8T7ZXPEIhfiaTbJUOI0j2yy2lhBVxCw7) size: 585 MB
+[RaspberryPi 3 image](https://e.pcloud.link/publink/show?code=XZ0IF7ZKTkInyFje8pTfuHOg6fK54v7bA2y) size: 571 MB
