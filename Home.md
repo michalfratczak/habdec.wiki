@@ -1,5 +1,11 @@
 Welcome to the habdec wiki!
 
+RaspberryPI image is NOT up-to-date. After installation, pull and rebuild.
+
+[RaspberryPi 3 image](https://e.pcloud.link/publink/show?code=XZ0IF7ZKTkInyFje8pTfuHOg6fK54v7bA2y) size: 571 MB
+
+***
+
 These bin releases are quite old now. It is recommended to build latest version. The easiest way is to install raspberryPi image, pull latest repo and build.
 
 Binary Releases:
@@ -27,6 +33,3 @@ Older releases:
 
 
 
-rPI image is NOT up-to-date. After installation, pull and rebuild.
-
-[RaspberryPi 3 image](https://e.pcloud.link/publink/show?code=XZ0IF7ZKTkInyFje8pTfuHOg6fK54v7bA2y) size: 571 MB
